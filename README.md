@@ -16,9 +16,8 @@ I turn raw data into decisions: cleaning and exploring datasets, building predic
 | Project | What it does | Tools |
 |---|---|---|
 | [Customer Churn Prediction](https://github.com/thrupz01/customer-churn-prediction) | Predicts which bank customers will leave; leakage-free pipeline, tuned gradient boosting, threshold chosen for business needs | Python, scikit-learn, imbalanced-learn |
-| [E-commerce Sales Analysis & Dashboard](https://github.com/thrupz01/ecommerce-sales-analysis) | 100k Olist orders modelled into a star schema; found that late deliveries cut review scores from 4.3★ to 2.3★; interactive dashboard + Power BI guide | Python, pandas, Streamlit, Plotly, Power BI |
+| [E-commerce Sales Analysis & Dashboard](https://github.com/thrupz01/ecommerce-sales-analysis) | 100k Olist orders modelled into a star schema; found that late deliveries cut review scores from 4.3★ to 2.3★; interactive dashboard + Power BI guide | Python, pandas, Streamlit, Plotly, DAX |
 | [SQL Business Case Studies](https://github.com/thrupz01/sql-business-case-studies) | 13 business questions on a music-store database: revenue trends, customer value tiers, unsold catalogue, sales-team performance | SQL (CTEs, window functions, recursive queries) |
-| Context-aware NMT for Dravidian languages *(PhD research, code private until publication)* | English→Kannada translation with NLLB-200 and IndicTrans2, LoRA fine-tuning, context modelling | Python, PyTorch, Hugging Face, NLP |
 
 ---
 
