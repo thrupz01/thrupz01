@@ -16,9 +16,9 @@ I turn raw data into decisions: cleaning and exploring datasets, building predic
 | Project | What it does | Tools |
 |---|---|---|
 | [Customer Churn Prediction](https://github.com/thrupz01/customer-churn-prediction) | Predicts which bank customers will leave; leakage-free pipeline, tuned gradient boosting, threshold chosen for business needs | Python, scikit-learn, imbalanced-learn |
-| Sales Data Analysis *(in progress)* | Sales trends, top products and regions, with an interactive dashboard | SQL, Power BI, pandas |
-| SQL Business Case Studies *(in progress)* | Business questions answered with joins, CTEs and window functions | SQL |
-| Dravidian Language NLP *(in progress)* | Machine translation / text processing for Dravidian languages | Python, PyTorch, NLP |
+| [E-commerce Sales Analysis & Dashboard](https://github.com/thrupz01/ecommerce-sales-analysis) | 100k Olist orders modelled into a star schema; found that late deliveries cut review scores from 4.3★ to 2.3★; interactive dashboard + Power BI guide | Python, pandas, Streamlit, Plotly, Power BI |
+| [SQL Business Case Studies](https://github.com/thrupz01/sql-business-case-studies) | 13 business questions on a music-store database: revenue trends, customer value tiers, unsold catalogue, sales-team performance | SQL (CTEs, window functions, recursive queries) |
+| Context-aware NMT for Dravidian languages *(PhD research, code private until publication)* | English→Kannada translation with NLLB-200 and IndicTrans2, LoRA fine-tuning, context modelling | Python, PyTorch, Hugging Face, NLP |
 
 ---
 
@@ -27,8 +27,9 @@ I turn raw data into decisions: cleaning and exploring datasets, building predic
 **Languages:** Python, SQL, C++
 **Data analysis:** pandas, NumPy, Matplotlib, Seaborn
 **Machine learning:** scikit-learn, imbalanced-learn, model evaluation & tuning
-**Deep learning / NLP:** PyTorch
-**BI & tools:** Power BI, Jupyter, Google Colab, Git & GitHub
+**Deep learning / NLP:** PyTorch, Hugging Face Transformers, LoRA fine-tuning (PEFT)
+**Data apps & BI:** Streamlit, Plotly, Power BI
+**Tools:** Jupyter, Google Colab, Git & GitHub
 
 ---
 
